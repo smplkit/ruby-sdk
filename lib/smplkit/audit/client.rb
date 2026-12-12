@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   module Audit
     # The Smpl Audit client — accessed via +client.audit+.

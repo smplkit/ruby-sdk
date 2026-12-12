@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 require "time"
 
 # The Smpl Jobs client — one unified +JobsClient+.

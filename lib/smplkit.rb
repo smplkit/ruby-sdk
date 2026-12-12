@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 # Official Ruby SDK for the smplkit platform.
 #
 #   require "smplkit"

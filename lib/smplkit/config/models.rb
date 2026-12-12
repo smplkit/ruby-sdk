@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   module Config
     # Type of a +ConfigItem+ value.

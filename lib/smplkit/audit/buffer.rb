@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   module Audit
     # Bounded in-memory queue + worker thread for fire-and-forget audit

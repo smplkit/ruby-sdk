@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 require_relative "lib/smplkit/version"
 
 # Derive the gem version at build time. We do not stamp version numbers into

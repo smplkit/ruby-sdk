@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 # The Smpl Platform client — cross-cutting CRUD on +client.platform+.
 #
 # +PlatformClient+ groups the account-wide configuration resources that aren't

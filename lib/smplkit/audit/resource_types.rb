@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   module Audit
     # +client.audit.resource_types.list+ — distinct +resource_type+ slugs

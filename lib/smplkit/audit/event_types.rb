@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   module Audit
     # +client.audit.event_types.list+ — distinct +event_type+ slugs seen for

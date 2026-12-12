@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 # Generates Gemfile.floor: every customer-facing runtime dependency pinned to
 # the lowest version a consumer could actually install together — i.e. the
 # lowest MUTUALLY-COMPATIBLE set satisfying the gemspec constraints. This lets

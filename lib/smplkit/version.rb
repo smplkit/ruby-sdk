@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   # Local-development fallback only. The canonical version of a published gem
   # is stamped into the gem's build-time metadata from the release tag by the

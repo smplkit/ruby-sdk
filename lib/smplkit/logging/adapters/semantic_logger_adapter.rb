@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 # This file is loaded conditionally by the LoggingClient — only when the
 # customer's app has +require "semantic_logger"+. The +require+ at the top is
 # safe because the file itself is only loaded after a successful

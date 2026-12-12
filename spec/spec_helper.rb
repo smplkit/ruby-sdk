@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 require "simplecov"
 SimpleCov.start do
   add_filter "/spec/"

@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 require "faraday/net_http_persistent"
 
 module Smplkit

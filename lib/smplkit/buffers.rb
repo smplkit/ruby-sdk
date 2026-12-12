@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 require "set"
 
 # Registration buffers backing the SDK's batched-discovery sub-clients.

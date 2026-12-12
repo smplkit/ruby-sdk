@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   module Audit
     # Wrap a generated-audit-API call and translate +ApiError+ into the

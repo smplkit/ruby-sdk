@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   module Logging
     # Resource-to-model conversion helpers for the logging wrapper.

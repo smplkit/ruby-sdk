@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   module Flags
     # Helpers that translate between server JSON and the SDK's wrapper model

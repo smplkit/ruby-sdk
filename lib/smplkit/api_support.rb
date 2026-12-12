@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   # Ruby-internal adapters bridging the generated client layer to the wrapper.
   #

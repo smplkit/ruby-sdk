@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 # The Smpl Config client — one unified +ConfigClient+.
 #
 # Smpl Config has two surfaces on a single client, mirroring how the audit and

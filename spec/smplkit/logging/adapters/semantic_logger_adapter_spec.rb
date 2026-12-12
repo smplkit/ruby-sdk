@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 require "spec_helper"
 require "semantic_logger"
 require "smplkit/logging/adapters/semantic_logger_adapter"

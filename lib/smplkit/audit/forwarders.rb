@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 # SIEM forwarder CRUD for the Smpl Audit client.
 #
 # Forwarders are part of the single unified audit surface — there is no

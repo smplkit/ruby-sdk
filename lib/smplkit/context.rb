@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 module Smplkit
   # Per-request context stash for context-sensitive evaluation (flags today,
   # likely more later).

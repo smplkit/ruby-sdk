@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 require "spec_helper"
 
 RSpec.describe Smplkit::Audit::ResourceTypes do
