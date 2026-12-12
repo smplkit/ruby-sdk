@@ -4,7 +4,7 @@
 [![CI](https://github.com/smplkit/ruby-sdk/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/smplkit/ruby-sdk/actions/workflows/ci-cd.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Official Ruby SDK for the [smplkit](https://www.smplkit.com) platform — flags, config, and logging APIs with runtime evaluation, live updates, and management operations.
+The official Ruby SDK for [smplkit](https://github.com/smplkit), an open-source, self-hosted suite of application infrastructure: **Config**, **Flags**, **Logging**, **Audit** and **Jobs**, with Postgres as the only dependency. The SDK talks to a smplkit server that you run yourself; self-hosting docs are coming soon.
 
 The Ruby SDK mirrors the [Python SDK](https://github.com/smplkit/python-sdk) class-for-class. Ruby-specific deviations are documented in [ADR-046](https://github.com/smplkit/app/blob/main/docs/adrs/ADR-046-ruby-sdk.md).
 
@@ -115,9 +115,10 @@ Both are pre-installed on the CI matrix runners. On a developer machine,
 install via Homebrew (`brew install node openjdk`) or your distribution's
 package manager.
 
-The repository follows the standard smplkit "every commit lands on `main`"
-workflow — see CLAUDE.md.
-
 ## License
 
-MIT — see [LICENSE](LICENSE).
+The Ruby SDK is licensed under the [MIT License](LICENSE). The smplkit servers and console are licensed under AGPL-3.0; the SDKs and tools are MIT, so you can use them in applications under any license.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Contributors sign a CLA the first time they open a pull request. Please report security issues privately, as described in [SECURITY.md](https://github.com/smplkit/.github/blob/main/SECURITY.md).
