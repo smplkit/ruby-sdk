@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 # Setup / cleanup helpers for jobs_showcase.rb.
 
 require "smplkit"

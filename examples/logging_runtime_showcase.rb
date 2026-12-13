@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+# SPDX-License-Identifier: MIT
+
 # Demonstrates the smplkit runtime SDK for Smpl Logging.
 #
 # Prerequisites:
