@@ -11,7 +11,7 @@ Two-layer architecture per ADR-021:
 
 ## The reference rule (ADR-046)
 
-The Python SDK at `smplkit/python-sdk` is the canonical reference for every public surface — class names, method names, comment text, showcase narrative. Where Ruby idiom genuinely demands a deviation, the deviation is documented in [ADR-046](https://github.com/smplkit/app/blob/main/docs/adrs/ADR-046-ruby-sdk.md). Do not invent new method names or restructure modules without a corresponding ADR-046 entry.
+The Python SDK at `smplkit/python-sdk` is the canonical reference for every public surface — class names, method names, comment text, showcase narrative. Where Ruby idiom genuinely demands a deviation, the deviation is documented in [ADR-046](https://github.com/smplkit/smplkit/blob/main/docs/adrs/ADR-046-ruby-sdk.md). Do not invent new method names or restructure modules without a corresponding ADR-046 entry.
 
 ## Regenerating clients
 

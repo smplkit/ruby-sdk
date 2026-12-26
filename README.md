@@ -6,7 +6,7 @@
 
 The official Ruby SDK for [smplkit](https://github.com/smplkit), an open-source, self-hosted suite of application infrastructure: **Config**, **Flags**, **Logging**, **Audit** and **Jobs**, with Postgres as the only dependency. The SDK talks to a smplkit server that you run yourself; self-hosting docs are coming soon.
 
-The Ruby SDK mirrors the [Python SDK](https://github.com/smplkit/python-sdk) class-for-class. Ruby-specific deviations are documented in [ADR-046](https://github.com/smplkit/app/blob/main/docs/adrs/ADR-046-ruby-sdk.md).
+The Ruby SDK mirrors the [Python SDK](https://github.com/smplkit/python-sdk) class-for-class. Ruby-specific deviations are documented in [ADR-046](https://github.com/smplkit/smplkit/blob/main/docs/adrs/ADR-046-ruby-sdk.md).
 
 ## Installation
 
@@ -66,7 +66,7 @@ Resolution order, lowest to highest priority:
 3. `SMPLKIT_*` environment variables
 4. Constructor arguments
 
-See [ADR-021](https://github.com/smplkit/app/blob/main/docs/adrs/ADR-021-client-strategy.md) for details.
+See [ADR-021](https://github.com/smplkit/smplkit/blob/main/docs/adrs/ADR-021-client-strategy.md) for details.
 
 ## Logging adapters
 
