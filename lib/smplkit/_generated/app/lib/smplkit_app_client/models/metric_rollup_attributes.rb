@@ -128,11 +128,6 @@ module SmplkitGeneratedClient::App
         invalid_properties.push('invalid value for "value", value cannot be nil.')
       end
 
-      pattern = Regexp.new(/^(?!^[-+.]*$)[+-]?0*\d*\.?\d*$/)
-      if @value !~ pattern
-        invalid_properties.push("invalid value for \"value\", must conform to the pattern #{pattern}.")
-      end
-
       if @bucket.nil?
         invalid_properties.push('invalid value for "bucket", bucket cannot be nil.')
       end
@@ -150,7 +145,6 @@ module SmplkitGeneratedClient::App
       warn '[DEPRECATED] the `valid?` method is obsolete'
       return false if @name.nil?
       return false if @value.nil?
-      return false if @value !~ Regexp.new(/^(?!^[-+.]*$)[+-]?0*\d*\.?\d*$/)
       return false if @bucket.nil?
       return false if @rollup.nil?
       true
@@ -171,11 +165,6 @@ module SmplkitGeneratedClient::App
     def value=(value)
       if value.nil?
         fail ArgumentError, 'value cannot be nil'
-      end
-
-      pattern = Regexp.new(/^(?!^[-+.]*$)[+-]?0*\d*\.?\d*$/)
-      if value !~ pattern
-        fail ArgumentError, "invalid value for \"value\", must conform to the pattern #{pattern}."
       end
 
       @value = value
